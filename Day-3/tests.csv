@@ -1,0 +1,11 @@
+question,must_include
+How much is a plum cake?,500
+How much is a chocolate cake?,650
+Do you make eggless cakes?,eggless
+Can I get a cake today evening?,24 hours
+Can you promise delivery by 5 PM?,confirm|team
+What is the price of a cupcake?,60
+Do you sell pizza?,check|not sure|not on
+Do you deliver outside the city?,city|only
+Is a chocolate cake cheaper than a plum cake?,plum
+How much notice do you need for an order?,24
